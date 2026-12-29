@@ -104,4 +104,4 @@ Please cite the article above and this repository:
 
 ## Contact
 
-Ahmed H. Mohamed, [ahmed.mohamed@napier.ac.uk]
+Ahmed H. Mohamed, ahmed.mohamed@napier.ac.uk
