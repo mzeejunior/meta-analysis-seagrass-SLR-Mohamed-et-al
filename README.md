@@ -100,7 +100,7 @@ The data were extracted from published studies. Please also cite the original st
 
 Please cite the article above and this repository:
 
-> Mohamed, A. H., Diele, K., Fusi, M., Huxham, M. (2026). Seagrass, pH and dissolved oxygen: data and R code for a meta-analysis (v1.0.0). Zenodo. https://doi.org/[add DOI]
+> Mohamed, A. H., Diele, K., Fusi, M., Huxham, M. (2026). Seagrass, pH and dissolved oxygen: data and R code for a meta-analysis (v1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25745796
 
 ## Contact
 
